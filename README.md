@@ -45,7 +45,6 @@ public class Pablo extends BackendDeveloper {
 ## 🧭 Atualmente
 
 ```
-🔨  Construindo um sistema de gerenciamento de clínica em Java (projeto pessoal)
 📚  Cursando ADS no IFBA, com foco em back-end
 🧩  Focado em APIs RESTful com Spring Boot
 🔐  Explorando o universo de Cybersecurity
